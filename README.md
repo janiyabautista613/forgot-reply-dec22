@@ -2,7 +2,7 @@
 
 [![Competition](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62.svg)](https://make.fun/competitions/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62)
 [![Rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62/janiyabautista613/forgot-reply-dec22/rank.svg)](https://make.fun/competitions/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62)
-[![Reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62/reward.svg)](https://make.fun/competitions/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62)
+[![Reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62/janiyabautista613/forgot-reply-dec22/reward.svg)](https://make.fun/competitions/u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62)
 
 An entry for the make.fun bounty **Funniest One-Line Excuse for Forgetting
 to Reply** ($2.01, 8 paid places, deadline 2026-12-23T00:02Z):
